@@ -1,0 +1,11 @@
+D:\Semester5\C#programming\Home_asigment\Home_asigment\bin\Debug\Home_asigment.exe.config
+D:\Semester5\C#programming\Home_asigment\Home_asigment\bin\Debug\Home_asigment.exe
+D:\Semester5\C#programming\Home_asigment\Home_asigment\bin\Debug\Home_asigment.pdb
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.csproj.AssemblyReference.cache
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.Form1.resources
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.Properties.Resources.resources
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.csproj.GenerateResource.cache
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.csproj.CoreCompileInputs.cache
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.exe
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.pdb
+D:\Semester5\C#programming\Home_asigment\Home_asigment\obj\Debug\Home_asigment.exe.config
