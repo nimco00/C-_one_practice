@@ -1,0 +1,11 @@
+D:\Semester5\C#programming\Bankk\Bankk\bin\Debug\Bankk.exe.config
+D:\Semester5\C#programming\Bankk\Bankk\bin\Debug\Bankk.exe
+D:\Semester5\C#programming\Bankk\Bankk\bin\Debug\Bankk.pdb
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.csproj.AssemblyReference.cache
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.Form1.resources
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.Properties.Resources.resources
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.csproj.GenerateResource.cache
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.csproj.CoreCompileInputs.cache
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.exe
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.pdb
+D:\Semester5\C#programming\Bankk\Bankk\obj\Debug\Bankk.exe.config
